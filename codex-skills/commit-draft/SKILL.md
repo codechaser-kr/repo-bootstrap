@@ -1,5 +1,5 @@
 ---
-name: commit
+name: commit-draft
 description: 변경사항을 분석하여 커밋 메시지를 생성합니다
 ---
 
