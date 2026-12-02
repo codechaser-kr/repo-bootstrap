@@ -1,5 +1,5 @@
 ---
-name: branch
+name: branch-rename
 description: 현재 브랜치의 변경사항을 분석하여 더 적절한 브랜치 이름을 제안합니다
 ---
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -e
 
-SKILLS=("branch" "commit" "pr-proposal" "git-hooks" "humanize-korean" "awesome-code-review")
-CLAUDE_SKILLS=("branch" "commit" "pr-proposal" "git-hooks" "humanize-korean" "awesome-code-review")
+SKILLS=("branch-rename" "commit-draft" "pr-proposal" "git-hooks" "humanize-korean" "awesome-code-review")
+CLAUDE_SKILLS=("branch-rename" "commit-draft" "pr-proposal" "git-hooks" "humanize-korean" "awesome-code-review")
 CC_PLUGIN_PACKAGE="cc-plugin-codex"
 
 CODEX_DIR="${HOME}/.agents/skills"
